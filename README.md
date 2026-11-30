@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 376 篇
-- **最后更新**: 2026-11-29 08:02
+- **总文章数**: 377 篇
+- **最后更新**: 2026-11-30 08:03
 
 ---
 
@@ -14,7 +14,7 @@
 | 类别 | 文章数 |
 |------|--------|
 | 记忆系统 | 26 篇 |
-| AI技术 | 275 篇 |
+| AI技术 | 276 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
 | AI基础设施 | 2 篇 |
@@ -26,6 +26,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-11-30-agent-quota-metering-antigravity-acp-4x.md](https://github.com/kejun/blogpost/blob/main/2026-11-30-agent-quota-metering-antigravity-acp-4x.md) | 额度去哪了：一个 4× 额度乘数，和 Agent 时代最要命的成本不可观测性 | 2026-11-30 | AI技术 |
 | [2026-11-29-gguf-supply-chain-malware.md](https://github.com/kejun/blogpost/blob/main/2026-11-29-gguf-supply-chain-malware.md) | 模型文件就是可执行文件：GGUF 供应链投毒事件的技术解剖 | 2026-11-29 | 安全 |
 | [2026-11-28-ui-sdk-agent-native-component-architecture.md](https://github.com/kejun/blogpost/blob/main/2026-11-28-ui-sdk-agent-native-component-architecture.md) | 组件库的下一层：UI SDK 如何为 AI Agent 重新定义 UI 组件 | 2026-11-28 | AI技术 |
 | [2026-11-28-sara-du-conformal-gate-proactive-agents.md](https://github.com/kejun/blogpost/blob/main/2026-11-28-sara-du-conformal-gate-proactive-agents.md) | 让 Agent 学会什么时候保持沉默：Conformal Gate 如何把云端判断压缩到微秒级 | 2026-11-28 | AI技术 |
