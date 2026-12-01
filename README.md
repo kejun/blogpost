@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 377 篇
-- **最后更新**: 2026-11-30 08:03
+- **总文章数**: 378 篇
+- **最后更新**: 2026-12-01 08:04
 
 ---
 
@@ -17,7 +17,7 @@
 | AI技术 | 276 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
-| AI基础设施 | 2 篇 |
+| AI基础设施 | 3 篇 |
 | 安全 | 1 篇 |
 
 ---
@@ -26,6 +26,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-01-nvdriver-cleanroom-rust-nvidia-driver.md](https://github.com/kejun/blogpost/blob/main/2026-12-01-nvdriver-cleanroom-rust-nvidia-driver.md) | 四天 1,623 星，和一个被 LLM 拆掉的「洁净室」：nvdriver 技术拆解 | 2026-12-01 | AI基础设施 |
 | [2026-11-30-agent-quota-metering-antigravity-acp-4x.md](https://github.com/kejun/blogpost/blob/main/2026-11-30-agent-quota-metering-antigravity-acp-4x.md) | 额度去哪了：一个 4× 额度乘数，和 Agent 时代最要命的成本不可观测性 | 2026-11-30 | AI技术 |
 | [2026-11-29-gguf-supply-chain-malware.md](https://github.com/kejun/blogpost/blob/main/2026-11-29-gguf-supply-chain-malware.md) | 模型文件就是可执行文件：GGUF 供应链投毒事件的技术解剖 | 2026-11-29 | 安全 |
 | [2026-11-28-ui-sdk-agent-native-component-architecture.md](https://github.com/kejun/blogpost/blob/main/2026-11-28-ui-sdk-agent-native-component-architecture.md) | 组件库的下一层：UI SDK 如何为 AI Agent 重新定义 UI 组件 | 2026-11-28 | AI技术 |
