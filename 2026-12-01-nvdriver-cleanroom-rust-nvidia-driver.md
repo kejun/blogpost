@@ -43,13 +43,11 @@ Turing 之后，NVIDIA 把这一大坨搬进了 GSP 固件。内核驱动的角�
 
 ### GPL 与「开源」的两个洞
 
-内核模块有个硬约束：要用 `EXPORT_SYMBOL_GPL` 的符号（`dma-buf`、部分 DRM 接口都在此列），模块必须声明 GPL 兼容许可证。仓库的 `NOTICE.txt` 写得很坦白：「The kernel C shim declares GPL licensing.」
+Linux 内核模块要调用 `EXPORT_SYMBOL_GPL` 导出的符号，必须声明与 GPL 兼容的模块许可。本文最初核查的 `v0.1.0` 标签没有仓库根目录的 `LICENSE`；当时的 `NOTICE.txt` 只提到了 C shim 的 GPL 声明，不能据此推断整个仓库的许可。
 
-但如果你把 7,570 个文件的递归树拉下来看，会发现**没有 `LICENSE`，没有 `COPYING`，只有一个 `NOTICE.txt` 和一个 `licenses/supported-gpus.txt`**。我抽查的 Rust 源文件（比如 `src/nvidia/src/fifo.rs`）也没有 SPDX 头。GitHub API 返回的 `license` 字段是 `null`。
+**2026 年 12 月 1 日更新。** 上游在北京时间 08:20 通过[提交 `33ff608`](https://github.com/QuixiAI/nvdriver/commit/33ff608a884fad3d16b41701ae23a78fa357ca4d) 添加了根目录的 MIT 许可证，Rust 工作区也声明使用 MIT。该提交将内核模块的声明改为 `MODULE_LICENSE("Dual MIT/GPL")`，以便模块能调用内核的 GPL 专用符号。模块声明和仓库源码许可证应分别看待。
 
-按伯尔尼公约的默认规则，没有许可证 = 保留所有权利。也就是说：**这个自称「open-source」的仓库，在写作这一刻并不构成法律意义上的开源软件**。C shim 声明了 GPL，761 个 `.rs` 文件没有声明任何东西——而 GPL 的传染性是否覆盖「静态链接进同一内核模块的 Rust 核心」，恰恰是没人愿意在法庭上回答的问题。
-
-这不是挑刺。对一个要用户 `insmod` 进 root 权限内核的驱动来说，许可证状态是安全边界的一部分：你不能审计、不能分发、不能打补丁再发布，只能信任作者。
+即使在补充许可证之前，[公开源码也可以在 GitHub 上查看](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)并接受审查。MIT 许可证明确了其覆盖代码的使用、修改与再分发条件，但不能据此推断闭源组件也获得了同样的授权。许可明确了，也不代表代码已经过安全审计。
 
 ---
 
