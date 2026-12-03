@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 379 篇
-- **最后更新**: 2026-12-02 08:03
+- **总文章数**: 380 篇
+- **最后更新**: 2026-12-03 08:05
 
 ---
 
@@ -18,7 +18,7 @@
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
 | AI基础设施 | 3 篇 |
-| 安全 | 1 篇 |
+| 安全 | 2 篇 |
 
 ---
 
@@ -26,6 +26,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-03-wireguard-v2-post-quantum-handshake.md](https://github.com/kejun/blogpost/blob/main/2026-12-03-wireguard-v2-post-quantum-handshake.md) | WireGuard v2：当 148 字节的握手撞上后量子密码学 | 2026-12-03 | 安全 |
 | [2026-12-02-amazon-ergo-open-weights-analysis.md](https://github.com/kejun/blogpost/blob/main/2026-12-02-amazon-ergo-open-weights-analysis.md) | 亚马逊的第一款开源权重模型 Ergo：1.1T MoE、626 GB 权重，和一份不像开源的许可证 | 2026-12-02 | AI技术 |
 | [2026-12-01-nvdriver-cleanroom-rust-nvidia-driver.md](https://github.com/kejun/blogpost/blob/main/2026-12-01-nvdriver-cleanroom-rust-nvidia-driver.md) | 四天 1,623 星，和一个被 LLM 拆掉的「洁净室」：nvdriver 技术拆解 | 2026-12-01 | AI基础设施 |
 | [2026-11-30-agent-quota-metering-antigravity-acp-4x.md](https://github.com/kejun/blogpost/blob/main/2026-11-30-agent-quota-metering-antigravity-acp-4x.md) | 额度去哪了：一个 4× 额度乘数，和 Agent 时代最要命的成本不可观测性 | 2026-11-30 | AI技术 |
