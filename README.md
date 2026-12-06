@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 382 篇
-- **最后更新**: 2026-12-05 08:05
+- **总文章数**: 383 篇
+- **最后更新**: 2026-12-06 08:04
 
 ---
 
@@ -14,7 +14,7 @@
 | 类别 | 文章数 |
 |------|--------|
 | 记忆系统 | 26 篇 |
-| AI技术 | 279 篇 |
+| AI技术 | 280 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
 | AI基础设施 | 3 篇 |
@@ -26,6 +26,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-06-molmo3-3d-grounding-open-vlm.md](https://github.com/kejun/blogpost/blob/main/2026-12-06-molmo3-3d-grounding-open-vlm.md) | Molmo 3：让开源 VLM 学会「指着说」——3D 接地、原生分割与一次数据工程的胜利 | 2026-12-06 | AI技术 |
 | [2026-12-05-qwen4-35b-a3b-hybrid-attention-engram-on-device.md](https://github.com/kejun/blogpost/blob/main/2026-12-05-qwen4-35b-a3b-hybrid-attention-engram-on-device.md) | Qwen4-35B-A3B 深度解析：当开源模型开始为「内存」而不是榜单设计架构 | 2026-12-05 | AI技术 |
 | [2026-12-04-minimax-m4-msa2-mflashkv.md](https://github.com/kejun/blogpost/blob/main/2026-12-04-minimax-m4-msa2-mflashkv.md) | MiniMax-M4：2.74T 参数、1M 上下文，和一台「带宽只有对手一半」的机器 | 2026-12-04 | AI技术 |
 | [2026-12-03-wireguard-v2-post-quantum-handshake.md](https://github.com/kejun/blogpost/blob/main/2026-12-03-wireguard-v2-post-quantum-handshake.md) | WireGuard v2：当 148 字节的握手撞上后量子密码学 | 2026-12-03 | 安全 |
