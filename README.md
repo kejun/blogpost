@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 384 篇
-- **最后更新**: 2026-12-06 23:41
+- **总文章数**: 385 篇
+- **最后更新**: 2026-12-07 08:07
 
 ---
 
@@ -17,7 +17,7 @@
 | AI技术 | 281 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
-| AI基础设施 | 3 篇 |
+| AI基础设施 | 4 篇 |
 | 安全 | 2 篇 |
 
 ---
@@ -26,6 +26,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-07-chrome-devtools-mcp-browser-sensors.md](https://github.com/kejun/blogpost/blob/main/2026-12-07-chrome-devtools-mcp-browser-sensors.md) | Chrome DevTools MCP 1.15：把浏览器接成 Agent 的仪器面板 | 2026-12-07 | AI基础设施 |
 | [2026-12-06-ai-agent-layered-verification.md](https://github.com/kejun/blogpost/blob/main/2026-12-06-ai-agent-layered-verification.md) | AI 智能体应用的分层验证指南 | 2026-12-06 | AI技术 |
 | [2026-12-06-molmo3-3d-grounding-open-vlm.md](https://github.com/kejun/blogpost/blob/main/2026-12-06-molmo3-3d-grounding-open-vlm.md) | Molmo 3：让开源 VLM 学会「指着说」——3D 接地、原生分割与一次数据工程的胜利 | 2026-12-06 | AI技术 |
 | [2026-12-05-qwen4-35b-a3b-hybrid-attention-engram-on-device.md](https://github.com/kejun/blogpost/blob/main/2026-12-05-qwen4-35b-a3b-hybrid-attention-engram-on-device.md) | Qwen4-35B-A3B 深度解析：当开源模型开始为「内存」而不是榜单设计架构 | 2026-12-05 | AI技术 |
