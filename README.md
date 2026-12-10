@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 387 篇
-- **最后更新**: 2026-12-09 08:02
+- **总文章数**: 388 篇
+- **最后更新**: 2026-12-10 08:04
 
 ---
 
@@ -19,6 +19,7 @@
 | 访谈翻译 | 2 篇 |
 | AI基础设施 | 4 篇 |
 | 安全 | 2 篇 |
+| 开发工具 | 1 篇 |
 
 ---
 
@@ -26,6 +27,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-10-google-anneal-rust-lean4-formal-verification.md](https://github.com/kejun/blogpost/blob/main/2026-12-10-google-anneal-rust-lean4-formal-verification.md) | Google 开源 Anneal：让 unsafe Rust 在 Lean 4 里“过一遍类型检查” | 2026-12-10 | 开发工具 |
 | [2026-12-09-copilot-fusion-multi-model-orchestration.md](https://github.com/kejun/blogpost/blob/main/2026-12-09-copilot-fusion-multi-model-orchestration.md) | 把路由的单位从「模型」换成「工作流」：GitHub Copilot Fusion 与多模型编排真正的隐形成本 | 2026-12-09 | AI技术 |
 | [2026-12-08-openworker-agent-governance-harness.md](https://github.com/kejun/blogpost/blob/main/2026-12-08-openworker-agent-governance-harness.md) | OpenWorker 冲上 GitHub 榜首：Andrew Ng 把「审批」做成了智能体的架构 | 2026-12-08 | AI技术 |
 | [2026-12-07-chrome-devtools-mcp-browser-sensors.md](https://github.com/kejun/blogpost/blob/main/2026-12-07-chrome-devtools-mcp-browser-sensors.md) | Chrome DevTools MCP 1.15：把浏览器接成 Agent 的仪器面板 | 2026-12-07 | AI基础设施 |
