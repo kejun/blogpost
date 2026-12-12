@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 389 篇
-- **最后更新**: 2026-12-11 08:03
+- **总文章数**: 390 篇
+- **最后更新**: 2026-12-12 08:03
 
 ---
 
@@ -20,6 +20,7 @@
 | AI基础设施 | 4 篇 |
 | 安全 | 3 篇 |
 | 开发工具 | 1 篇 |
+| AI Agent | 1 篇 |
 
 ---
 
@@ -27,6 +28,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-12-context-mode-tool-output-offloading.md](https://github.com/kejun/blogpost/blob/main/2026-12-12-context-mode-tool-output-offloading.md) | 把 99% 的工具输出挡在上下文之外：Context Mode 的架构、数字与边界 | 2026-12-12 | AI Agent |
 | [2026-12-11-gitlab-hidden-ai-context-prompt-injection.md](https://github.com/kejun/blogpost/blob/main/2026-12-11-gitlab-hidden-ai-context-prompt-injection.md) | 把指令藏进 HTML：GitLab 给每个 19.2+ 实例的隐藏提示注入 | 2026-12-11 | 安全 |
 | [2026-12-10-google-anneal-rust-lean4-formal-verification.md](https://github.com/kejun/blogpost/blob/main/2026-12-10-google-anneal-rust-lean4-formal-verification.md) | Google 开源 Anneal：让 unsafe Rust 在 Lean 4 里“过一遍类型检查” | 2026-12-10 | 开发工具 |
 | [2026-12-09-copilot-fusion-multi-model-orchestration.md](https://github.com/kejun/blogpost/blob/main/2026-12-09-copilot-fusion-multi-model-orchestration.md) | 把路由的单位从「模型」换成「工作流」：GitHub Copilot Fusion 与多模型编排真正的隐形成本 | 2026-12-09 | AI技术 |
