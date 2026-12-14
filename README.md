@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 391 篇
-- **最后更新**: 2026-12-13 08:03
+- **总文章数**: 392 篇
+- **最后更新**: 2026-12-14 08:04
 
 ---
 
@@ -17,7 +17,7 @@
 | AI技术 | 283 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
-| AI基础设施 | 4 篇 |
+| AI基础设施 | 5 篇 |
 | 安全 | 3 篇 |
 | 开发工具 | 1 篇 |
 | AI Agent | 2 篇 |
@@ -28,6 +28,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-14-deterministic-bittorrent-infohash-model-distribution.md](https://github.com/kejun/blogpost/blob/main/2026-12-14-deterministic-bittorrent-infohash-model-distribution.md) | 同一个模型，两种 infohash：BitTorrent 内容寻址在开源权重分发上的真问题 | 2026-12-14 | AI基础设施 |
 | [2026-12-13-cloudflare-security-audit-skill-harness.md](https://github.com/kejun/blogpost/blob/main/2026-12-13-cloudflare-security-audit-skill-harness.md) | 把 450 行 Skill 变成 128 个仓库的审计流水线：Cloudflare security-audit 的架构、数字与边界 | 2026-12-13 | AI Agent |
 | [2026-12-12-context-mode-tool-output-offloading.md](https://github.com/kejun/blogpost/blob/main/2026-12-12-context-mode-tool-output-offloading.md) | 把 99% 的工具输出挡在上下文之外：Context Mode 的架构、数字与边界 | 2026-12-12 | AI Agent |
 | [2026-12-11-gitlab-hidden-ai-context-prompt-injection.md](https://github.com/kejun/blogpost/blob/main/2026-12-11-gitlab-hidden-ai-context-prompt-injection.md) | 把指令藏进 HTML：GitLab 给每个 19.2+ 实例的隐藏提示注入 | 2026-12-11 | 安全 |
