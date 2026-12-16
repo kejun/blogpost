@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 393 篇
-- **最后更新**: 2026-12-15 08:04
+- **总文章数**: 394 篇
+- **最后更新**: 2026-12-16 08:16
 
 ---
 
@@ -21,6 +21,7 @@
 | 安全 | 3 篇 |
 | 开发工具 | 1 篇 |
 | AI Agent | 3 篇 |
+| AI 工程 | 1 篇 |
 
 ---
 
@@ -28,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-16-go-binary-bloat-reflection-dce.md](https://github.com/kejun/blogpost/blob/main/2026-12-16-go-binary-bloat-reflection-dce.md) | 87 MB 的 Hello World：Go 链接器、反射与 LLM SDK 的体积账 | 2026-12-16 | AI 工程 |
 | [2026-12-15-openai-skydive-streaming-computer-use-latency.md](https://github.com/kejun/blogpost/blob/main/2026-12-15-openai-skydive-streaming-computer-use-latency.md) | 把截图循环换成一条视频流：OpenAI Skydive 的 17 倍速省在哪里，又卡在哪里 | 2026-12-15 | AI Agent |
 | [2026-12-14-deterministic-bittorrent-infohash-model-distribution.md](https://github.com/kejun/blogpost/blob/main/2026-12-14-deterministic-bittorrent-infohash-model-distribution.md) | 同一个模型，两种 infohash：BitTorrent 内容寻址在开源权重分发上的真问题 | 2026-12-14 | AI基础设施 |
 | [2026-12-13-cloudflare-security-audit-skill-harness.md](https://github.com/kejun/blogpost/blob/main/2026-12-13-cloudflare-security-audit-skill-harness.md) | 把 450 行 Skill 变成 128 个仓库的审计流水线：Cloudflare security-audit 的架构、数字与边界 | 2026-12-13 | AI Agent |
