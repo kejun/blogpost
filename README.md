@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 395 篇
-- **最后更新**: 2026-12-17 08:05
+- **总文章数**: 396 篇
+- **最后更新**: 2026-12-18 08:04
 
 ---
 
@@ -14,7 +14,7 @@
 | 类别 | 文章数 |
 |------|--------|
 | 记忆系统 | 26 篇 |
-| AI技术 | 283 篇 |
+| AI技术 | 284 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
 | AI基础设施 | 5 篇 |
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-18-mistral-5-nemochonk-hybrid-attention-open-weights.md](https://github.com/kejun/blogpost/blob/main/2026-12-18-mistral-5-nemochonk-hybrid-attention-open-weights.md) | 95B 跑 1M 上下文：拆开 Mistral 5 NemoChonk 的混合注意力账本与改过的 MIT | 2026-12-18 | AI技术 |
 | [2026-12-17-gemini-titanium-cyber-defense-gated-access.md](https://github.com/kejun/blogpost/blob/main/2026-12-17-gemini-titanium-cyber-defense-gated-access.md) | 把拒答搬进采购合同：Gemini Titanium 的七个战场、缺失的分母与 0.3% 的注入率 | 2026-12-17 | 安全 |
 | [2026-12-16-go-binary-bloat-reflection-dce.md](https://github.com/kejun/blogpost/blob/main/2026-12-16-go-binary-bloat-reflection-dce.md) | 87 MB 的 Hello World：Go 链接器、反射与 LLM SDK 的体积账 | 2026-12-16 | AI 工程 |
 | [2026-12-15-openai-skydive-streaming-computer-use-latency.md](https://github.com/kejun/blogpost/blob/main/2026-12-15-openai-skydive-streaming-computer-use-latency.md) | 把截图循环换成一条视频流：OpenAI Skydive 的 17 倍速省在哪里，又卡在哪里 | 2026-12-15 | AI Agent |
