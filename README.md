@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 399 篇
-- **最后更新**: 2026-12-21 08:02
+- **总文章数**: 400 篇
+- **最后更新**: 2026-12-22 08:06
 
 ---
 
@@ -17,7 +17,7 @@
 | AI技术 | 284 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
-| AI基础设施 | 7 篇 |
+| AI基础设施 | 8 篇 |
 | 安全 | 4 篇 |
 | 开发工具 | 2 篇 |
 | AI Agent | 3 篇 |
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-22-lfm3-dflash2-draft-tree-hardware.md](https://github.com/kejun/blogpost/blob/main/2026-12-22-lfm3-dflash2-draft-tree-hardware.md) | 15 个节点与 34 行树：LFM3-DFlash2 把投机解码的树宽变成了硬件参数 | 2026-12-22 | AI基础设施 |
 | [2026-12-21-dwarfstar-ds4-model-specific-inference-engine.md](https://github.com/kejun/blogpost/blob/main/2026-12-21-dwarfstar-ds4-model-specific-inference-engine.md) | 96,000 行 C 与一张专家棋盘：DwarfStar 把 422B 模型塞进 128GB Mac 的取舍 | 2026-12-21 | AI基础设施 |
 | [2026-12-20-tokenizers-v1-simd-bpe-rewrite.md](https://github.com/kejun/blogpost/blob/main/2026-12-20-tokenizers-v1-simd-bpe-rewrite.md) | 50 倍加速与 99.99% 的同一个答案：tokenizers v1.0.0 如何重写正则引擎、哈希表与 BPE | 2026-12-20 | AI基础设施 |
 | [2026-12-19-anthropic-rattle-verified-rust-dialect.md](https://github.com/kejun/blogpost/blob/main/2026-12-19-anthropic-rattle-verified-rust-dialect.md) | Anthropic 开源 Rattle：当 Rust 方言自带证明，编译器自己也是被验证的 | 2026-12-19 | 开发工具 |
