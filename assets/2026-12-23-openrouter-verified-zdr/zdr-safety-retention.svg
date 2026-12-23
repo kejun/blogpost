@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" font-family="ui-sans-serif,system-ui,Helvetica,Arial">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#111">ZDR 名单内的 Safety Retention 条件项（截至 2026-12-23 08:00 CST）</text>
+<text x="24" y="56" font-size="12.5" fill="#555">GET /api/v1/endpoints/zdr：1,191 条 endpoint 中 160 条（13.4%）带 safety_retention 标记；每条 endpoint 为「模型×provider×路由变体」</text>
+<text x="158" y="92" font-size="13.5" text-anchor="end" fill="#222">DeepInfra</text>
+<rect x="170" y="70" width="611.5555555555555" height="26" fill="#414651"/>
+<text x="789.5555555555555" y="89" font-size="12.5" fill="#333">172</text>
+<text x="158" y="144" font-size="13.5" text-anchor="end" fill="#222">Amazon Bedrock</text>
+<rect x="170" y="122" width="188.44444444444443" height="26" fill="#414651"/>
+<text x="366.44444444444446" y="141" font-size="12.5" fill="#333">53</text>
+<text x="158" y="196" font-size="13.5" text-anchor="end" fill="#222">Azure</text>
+<rect x="170" y="174" width="224.0" height="26" fill="#414651"/>
+<rect x="394.0" y="174" width="17.77777777777778" height="26" fill="#e5484d"/>
+<text x="419.77777777777777" y="193" font-size="12.5" fill="#333">68（条件 5）</text>
+<text x="158" y="248" font-size="13.5" text-anchor="end" fill="#222">Google</text>
+<rect x="170" y="226" width="49.77777777777777" height="26" fill="#414651"/>
+<rect x="219.77777777777777" y="226" width="206.2222222222222" height="26" fill="#e5484d"/>
+<text x="434.0" y="245" font-size="12.5" fill="#333">72（条件 58）</text>
+<text x="158" y="300" font-size="13.5" text-anchor="end" fill="#222">OpenAI</text>
+<rect x="170" y="278" width="344.88888888888886" height="26" fill="#e5484d"/>
+<text x="522.8888888888889" y="297" font-size="12.5" fill="#333">97（条件 97）</text>
+<rect x="170" y="302" width="14" height="14" fill="#414651"/><text x="190" y="313" font-size="12" fill="#333">严格 ZDR endpoint</text>
+<rect x="340" y="302" width="14" height="14" fill="#e5484d"/><text x="360" y="313" font-size="12" fill="#333">Safety Retention（仅在允许 Safety Retention 时可用）</text>
+</svg>
