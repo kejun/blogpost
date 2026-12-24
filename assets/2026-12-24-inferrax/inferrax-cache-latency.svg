@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">专家缓存上限 vs 解码速度（Mistral 5 95B-A7B，M5 Max 64 GiB）</text>
+  <line x1="80" y1="30" x2="80" y2="330" stroke="#333"/>
+  <line x1="80" y1="330" x2="720" y2="330" stroke="#333"/>
+  <g font-size="11" fill="#555">
+    <line x1="80" y1="30" x2="720" y2="30" stroke="#e5e5e5"/><text x="74" y="34" text-anchor="end">180</text>
+    <line x1="80" y1="105" x2="720" y2="105" stroke="#e5e5e5"/><text x="74" y="109" text-anchor="end">135</text>
+    <line x1="80" y1="180" x2="720" y2="180" stroke="#e5e5e5"/><text x="74" y="184" text-anchor="end">90</text>
+    <line x1="80" y1="255" x2="720" y2="255" stroke="#e5e5e5"/><text x="74" y="259" text-anchor="end">45</text>
+    <text x="74" y="334" text-anchor="end">0</text>
+    <text x="80" y="352" text-anchor="middle">14</text>
+    <text x="200" y="352" text-anchor="middle">20</text>
+    <text x="320" y="352" text-anchor="middle">26</text>
+    <text x="440" y="352" text-anchor="middle">32</text>
+    <text x="560" y="352" text-anchor="middle">38</text>
+    <text x="680" y="352" text-anchor="middle">44</text>
+    <text x="400" y="374" text-anchor="middle" font-size="12" fill="#333">峰值物理内存（GiB，Mach phys_footprint）</text>
+    <text x="20" y="180" text-anchor="middle" font-size="12" fill="#333" transform="rotate(-90 20 180)">解码速度（tok/s）</text>
+  </g>
+  <line x1="340" y1="30" x2="340" y2="330" stroke="#d9534f" stroke-dasharray="5 4"/>
+  <text x="346" y="48" font-size="11" fill="#d9534f">36 GiB 机器的 GPU 常驻上限 ≈27 GiB</text>
+  <polyline points="121.6,287.2 206.4,242.0 263.8,178.2 299.0,63.2" fill="none" stroke="#1f77b4" stroke-width="2.5"/>
+  <g fill="#1f77b4">
+    <circle cx="121.6" cy="287.2" r="4.5"/><circle cx="206.4" cy="242.0" r="4.5"/><circle cx="263.8" cy="178.2" r="4.5"/><circle cx="299.0" cy="63.2" r="4.5"/>
+  </g>
+  <g font-size="11" fill="#1f77b4">
+    <text x="128" y="284">16.08 GiB / 25.5</text>
+    <text x="212" y="236">20.32 GiB / 52.8</text>
+    <text x="270" y="170">23.19 GiB / 91.1</text>
+    <text x="306" y="60">24.95 GiB / 160.1</text>
+  </g>
+  <polygon points="652.4,224 660.4,232 652.4,240 644.4,232" fill="#c0392b"/>
+  <text x="652.4" y="256" text-anchor="middle" font-size="11" fill="#c0392b">MLX 全量 42.62 GiB / 58.8 tok/s</text>
+  <text x="90" y="400" font-size="10" fill="#777">数据：inferrax BENCHMARKS.md（M5 Max 40 核 GPU / 64 GiB，macOS 27.3，Metal 4.1，MTP，贪心解码，128 tokens）。抓取于 2026-12-24。</text>
+</svg>
