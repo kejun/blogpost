@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 403 篇
-- **最后更新**: 2026-12-25 08:03
+- **总文章数**: 404 篇
+- **最后更新**: 2026-12-26 08:02
 
 ---
 
@@ -17,7 +17,7 @@
 | AI技术 | 285 篇 |
 | 数据库 | 3 篇 |
 | 访谈翻译 | 2 篇 |
-| AI基础设施 | 10 篇 |
+| AI基础设施 | 11 篇 |
 | 安全 | 4 篇 |
 | 开发工具 | 2 篇 |
 | AI Agent | 3 篇 |
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-26-hy41-flash-dfly21-long-context-speculative-decoding.md](https://github.com/kejun/blogpost/blob/main/2026-12-26-hy41-flash-dfly21-long-context-speculative-decoding.md) | Hy4.1 Flash 与 DFly2.1：长上下文推测解码的隐形账本 | 2026-12-26 | AI基础设施 |
 | [2026-12-25-addyosmani-agent-skills-engineering-workflow.md](https://github.com/kejun/blogpost/blob/main/2026-12-25-addyosmani-agent-skills-engineering-workflow.md) | 把资深工程师的工作程序写进 Agent：addyosmani/agent-skills 的 26 个 Skill、反合理化表与 16 个路由用例 | 2026-12-25 | AI技术 |
 | [2026-12-24-inferrax-moe-slab-metal41.md](https://github.com/kejun/blogpost/blob/main/2026-12-24-inferrax-moe-slab-metal41.md) | 23 GiB 装下 95B MoE：Inferrax 把本地推理的成本从「全量加载」改成了「按需驻留」 | 2026-12-24 | AI基础设施 |
 | [2026-12-23-openrouter-verified-zdr-audit-canary-tee.md](https://github.com/kejun/blogpost/blob/main/2026-12-23-openrouter-verified-zdr-audit-canary-tee.md) | 从「我们不存数据」到「可被审计的承诺」：OpenRouter Verified ZDR 的证据链、Canary 探针与 TEE 边界 | 2026-12-23 | AI基础设施 |
