@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Helvetica,Arial,sans-serif">
+  <rect width="860" height="420" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" font-weight="bold" fill="#111">Skymetal 的单份 off-heap 布局：两种语言原地读同一块内存</text>
+  <text x="30" y="64" font-size="12" fill="#666">示意基于 issue #32824 对 PathFragment 的描述（hash@0, len@4, bytes@8）；非按字节比例绘制</text>
+
+  <!-- JVM side -->
+  <text x="30" y="105" font-size="13" font-weight="bold" fill="#8a2b2b">迁移前：JVM 对象图（每个对象含对象头与引用指针）</text>
+  <rect x="30" y="120" width="150" height="64" rx="6" fill="#f7e8e8" stroke="#c98b8b"/>
+  <text x="42" y="142" font-size="12" fill="#333">PathFragment 对象</text>
+  <text x="42" y="160" font-size="11" fill="#555">header 12B + 引用</text>
+  <text x="42" y="176" font-size="11" fill="#555">→ hash / len</text>
+  <path d="M180 152 H250" stroke="#c98b8b" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="250" y="120" width="150" height="64" rx="6" fill="#f7e8e8" stroke="#c98b8b"/>
+  <text x="262" y="142" font-size="12" fill="#333">String / byte[ ]</text>
+  <text x="262" y="160" font-size="11" fill="#555">独立分配</text>
+  <text x="262" y="176" font-size="11" fill="#555">GC 可达图维护</text>
+  <text x="425" y="146" font-size="11" fill="#8a2b2b">分配次数多、</text>
+  <text x="425" y="163" font-size="11" fill="#8a2b2b">对象头与指针占额外空间</text>
+
+  <!-- Arrow down -->
+  <text x="30" y="222" font-size="13" fill="#444">迁移后：单块 off-heap，Rust 解引用字段，Java 持 native 地址按偏移读（无 FFI、无拷贝）</text>
+
+  <!-- memory block -->
+  <rect x="30" y="240" width="780" height="66" fill="#eef4fb" stroke="#4a76a8"/>
+  <rect x="30" y="240" width="200" height="66" fill="#d6e6f7" stroke="#4a76a8"/>
+  <rect x="230" y="240" width="200" height="66" fill="#cfe0f3" stroke="#4a76a8"/>
+  <rect x="430" y="240" width="380" height="66" fill="#e8f1fa" stroke="#4a76a8"/>
+  <text x="48" y="266" font-size="12" fill="#1f3f5f">hash (u32)</text>
+  <text x="48" y="286" font-size="11" fill="#456">offset 0</text>
+  <text x="248" y="266" font-size="12" fill="#1f3f5f">len (u32)</text>
+  <text x="248" y="286" font-size="11" fill="#456">offset 4</text>
+  <text x="448" y="266" font-size="12" fill="#1f3f5f">path bytes（inline）</text>
+  <text x="448" y="286" font-size="11" fill="#456">offset 8 ... 一次分配、零终止符约束</text>
+
+  <!-- readers -->
+  <text x="30" y="340" font-size="12" font-weight="bold" fill="#1f5f3f">Rust 侧</text>
+  <text x="95" y="340" font-size="12" fill="#333">#[repr(C)] 结构体，直接读字段</text>
+  <text x="30" y="372" font-size="12" font-weight="bold" fill="#7a5a1f">Java 侧</text>
+  <text x="95" y="372" font-size="12" fill="#333">包装类只存 long ptr，按相同偏移原地读取</text>
+  <text x="30" y="404" font-size="11" fill="#888">开放问题（官方自陈）：引用环、跨堆生命周期追踪、compact pointer</text>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c98b8b"/></marker></defs>
+</svg>
