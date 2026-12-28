@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" fill="#ffffff"/>
+
+  <text x="40" y="38" font-size="20" font-weight="700" fill="#0f172a">GPU 上的 JSON 解析：六步全部归约为并行原语</text>
+  <text x="40" y="60" font-size="12" fill="#64748b">source: chunkofcoal.com/posts/gpu-json (2026-12-27) · 示意图，非实测数据</text>
+
+  <!-- stage boxes row 1 -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="40" y="90" width="128" height="74" rx="10" fill="#ecfdf5" stroke="#0f766e"/>
+    <text x="104" y="116" font-weight="700" fill="#0f766e">① 字符串掩码</text>
+    <text x="104" y="136" fill="#334155">字符→跳转函数</text>
+    <text x="104" y="153" fill="#64748b">前缀扫描(复合)</text>
+
+    <rect x="196" y="90" width="128" height="74" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="260" y="116" font-weight="700" fill="#1e293b">② token 边界</text>
+    <text x="260" y="136" fill="#334155">看相邻字节</text>
+    <text x="260" y="153" fill="#64748b">map</text>
+
+    <rect x="352" y="90" width="128" height="74" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="416" y="116" font-weight="700" fill="#1e293b">③ 嵌套深度</text>
+    <text x="416" y="136" fill="#334155">[ +1 / ] -1</text>
+    <text x="416" y="153" fill="#64748b">前缀和</text>
+
+    <rect x="508" y="90" width="128" height="74" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="572" y="116" font-weight="700" fill="#1e293b">④ 父容器</text>
+    <text x="572" y="136" fill="#334155">同深度最近开括号</text>
+    <text x="572" y="153" fill="#64748b">stack monoid</text>
+
+    <rect x="664" y="90" width="128" height="74" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="728" y="116" font-weight="700" fill="#1e293b">⑤ 组装 tape</text>
+    <text x="728" y="136" fill="#334155">定长 token 记录</text>
+    <text x="728" y="153" fill="#64748b">stream compaction</text>
+
+    <rect x="820" y="90" width="110" height="74" rx="10" fill="#fffbeb" stroke="#d97706"/>
+    <text x="875" y="116" font-weight="700" fill="#b45309">⑥ 校验</text>
+    <text x="875" y="136" fill="#334155">RFC 8259</text>
+    <text x="875" y="153" fill="#64748b">局部规则检查</text>
+  </g>
+  <g stroke="#64748b" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+    <path d="M168 127 H192"/>
+    <path d="M324 127 H348"/>
+    <path d="M480 127 H504"/>
+    <path d="M636 127 H660"/>
+    <path d="M792 127 H816"/>
+  </g>
+
+  <!-- divider -->
+  <line x1="40" y1="196" x2="920" y2="196" stroke="#e2e8f0"/>
+
+  <!-- B: state machine -->
+  <text x="40" y="226" font-size="14" font-weight="700" fill="#0f172a">第一步的核心：3 状态的字符串 DFA</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="60" y="250" width="150" height="248" rx="10" fill="#0f766e"/>
+    <text x="135" y="285" font-size="13" fill="#ffffff" font-weight="700">转移函数 f_b</text>
+    <text x="135" y="310" fill="#d1fae5">每个字节 → S → S</text>
+    <text x="135" y="336" fill="#d1fae5">3 状态 ⇒ 3 个 u32</text>
+    <text x="135" y="362" fill="#d1fae5">复合 = 查表再查表</text>
+    <text x="135" y="388" fill="#d1fae5">结合律 ✓  有单位元 ✓</text>
+    <text x="135" y="414" fill="#d1fae5">不交换，顺序敏感</text>
+    <text x="135" y="440" font-size="12" fill="#a7f3d0">f: {O,I,E} → {O,I,E}</text>
+
+    <!-- scan tree -->
+    <g fill="#eff6ff" stroke="#3b82f6">
+      <rect x="330" y="262" width="70" height="34" rx="6"/>
+      <rect x="420" y="262" width="70" height="34" rx="6"/>
+      <rect x="510" y="262" width="70" height="34" rx="6"/>
+      <rect x="600" y="262" width="70" height="34" rx="6"/>
+      <rect x="375" y="316" width="70" height="34" rx="6"/>
+      <rect x="555" y="316" width="70" height="34" rx="6"/>
+      <rect x="465" y="370" width="70" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+    </g>
+    <g font-size="12" fill="#1e3a8a">
+      <text x="365" y="283">h0</text><text x="455" y="283">h1</text>
+      <text x="545" y="283">h2</text><text x="635" y="283">h3</text>
+      <text x="410" y="337">h0∘h1</text><text x="590" y="337">h2∘h3</text>
+      <text x="500" y="391">h0..h3</text>
+    </g>
+    <g stroke="#3b82f6" stroke-width="1.4" fill="none">
+      <path d="M365 296 L410 314"/><path d="M455 296 L420 314"/>
+      <path d="M545 296 L590 314"/><path d="M635 296 L600 314"/>
+      <path d="M410 350 L500 368"/><path d="M590 350 L510 368"/>
+    </g>
+    <text x="530" y="440" font-size="12" fill="#64748b">Brent–Kung 扫描：O(n) 工作量，O(log n) 深度</text>
+  </g>
+
+  <!-- right annotation -->
+  <g font-size="12" fill="#334155">
+    <rect x="720" y="226" width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="736" y="250" font-weight="700" fill="#0f172a">为什么偏偏是幺半群</text>
+    <text x="736" y="274">· 加法只是特例</text>
+    <text x="736" y="296">· 运算只需结合律 + 单位元</text>
+    <text x="736" y="318">· 函数复合天然满足</text>
+    <text x="736" y="340">· 复合顺序按输入顺序</text>
+  </g>
+  <g font-size="12" fill="#334155">
+    <rect x="720" y="370" width="200" height="128" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+    <text x="736" y="394" font-weight="700" fill="#9a3412">工程边界（HN 讨论）</text>
+    <text x="736" y="418">· 主机↔显存往返有固定成本</text>
+    <text x="736" y="440">· 小文档：延迟不利</text>
+    <text x="736" y="462">· 数据已在 VRAM / 统一内存</text>
+    <text x="736" y="484">· 截至发文尚无基准数据</text>
+  </g>
+</svg>
