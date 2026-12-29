@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 406 篇
-- **最后更新**: 2026-12-28 08:03
+- **总文章数**: 407 篇
+- **最后更新**: 2026-12-29 08:03
 
 ---
 
@@ -21,7 +21,7 @@
 | 安全 | 4 篇 |
 | 开发工具 | 4 篇 |
 | AI Agent | 3 篇 |
-| AI 工程 | 1 篇 |
+| AI 工程 | 2 篇 |
 
 ---
 
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-29-fastapi-native-mcp-app-mcp.md](https://github.com/kejun/blogpost/blob/main/2026-12-29-fastapi-native-mcp-app-mcp.md) | FastAPI 原生支持 MCP：app.mcp() 与 Agent 时代的框架形态 | 2026-12-29 | AI 工程 |
 | [2026-12-28-gpu-json-parsing-monoid-prefix-scan.md](https://github.com/kejun/blogpost/blob/main/2026-12-28-gpu-json-parsing-monoid-prefix-scan.md) | 把 JSON 解析搬上 GPU：从一个逗号的歧义，到「转移函数构成幺半群」 | 2026-12-28 | 开发工具 |
 | [2026-12-27-bazel-skymetal-java-rust-incremental-port.md](https://github.com/kejun/blogpost/blob/main/2026-12-27-bazel-skymetal-java-rust-incremental-port.md) | 把 JVM 从构建系统里拆出去：Bazel Project Skymetal 的增量移植工程学 | 2026-12-27 | 开发工具 |
 | [2026-12-26-hy41-flash-dfly21-long-context-speculative-decoding.md](https://github.com/kejun/blogpost/blob/main/2026-12-26-hy41-flash-dfly21-long-context-speculative-decoding.md) | Hy4.1 Flash 与 DFly2.1：长上下文推测解码的隐形账本 | 2026-12-26 | AI基础设施 |
