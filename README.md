@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 407 篇
-- **最后更新**: 2026-12-29 08:03
+- **总文章数**: 408 篇
+- **最后更新**: 2026-12-30 08:03
 
 ---
 
@@ -21,7 +21,7 @@
 | 安全 | 4 篇 |
 | 开发工具 | 4 篇 |
 | AI Agent | 3 篇 |
-| AI 工程 | 2 篇 |
+| AI 工程 | 3 篇 |
 
 ---
 
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2026-12-30-marlin-kv-memory-silent-reasoning-4b.md](https://github.com/kejun/blogpost/blob/main/2026-12-30-marlin-kv-memory-silent-reasoning-4b.md) | Marlin-4B 深度拆解：把思考写进 KV 槽位 | 2026-12-30 | AI 工程 |
 | [2026-12-29-fastapi-native-mcp-app-mcp.md](https://github.com/kejun/blogpost/blob/main/2026-12-29-fastapi-native-mcp-app-mcp.md) | FastAPI 原生支持 MCP：app.mcp() 与 Agent 时代的框架形态 | 2026-12-29 | AI 工程 |
 | [2026-12-28-gpu-json-parsing-monoid-prefix-scan.md](https://github.com/kejun/blogpost/blob/main/2026-12-28-gpu-json-parsing-monoid-prefix-scan.md) | 把 JSON 解析搬上 GPU：从一个逗号的歧义，到「转移函数构成幺半群」 | 2026-12-28 | 开发工具 |
 | [2026-12-27-bazel-skymetal-java-rust-incremental-port.md](https://github.com/kejun/blogpost/blob/main/2026-12-27-bazel-skymetal-java-rust-incremental-port.md) | 把 JVM 从构建系统里拆出去：Bazel Project Skymetal 的增量移植工程学 | 2026-12-27 | 开发工具 |
