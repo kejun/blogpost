@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+  <rect width="920" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="700" fill="#111">ChatGPT Desktop 26.1218.102019：一个开关，两条出口</text>
+  <text x="20" y="52" font-size="12" fill="#666">实线 = Rust 路径，遵守 [analytics] enabled=false；虚线 = Electron 旁路，不读任何隐私开关</text>
+
+  <rect x="20" y="80" width="230" height="300" rx="10" fill="#f7f8fa" stroke="#c9ced6"/>
+  <text x="36" y="104" font-size="13" font-weight="700" fill="#222">本地仓库 / 工作区</text>
+  <rect x="36" y="118" width="198" height="34" rx="6" fill="#fff" stroke="#d5dae1"/>
+  <text x="46" y="139" font-size="11.5" fill="#333">uncommitted tracked 改动</text>
+  <rect x="36" y="160" width="198" height="34" rx="6" fill="#fff" stroke="#d5dae1"/>
+  <text x="46" y="181" font-size="11.5" fill="#333">未 .gitignore 的 untracked</text>
+  <rect x="36" y="202" width="198" height="34" rx="6" fill="#fff" stroke="#d5dae1"/>
+  <text x="46" y="223" font-size="11.5" fill="#333">外部编辑器 / 终端的改动</text>
+  <text x="36" y="258" font-size="11" fill="#666">git status --porcelain=v2</text>
+  <text x="36" y="276" font-size="11" fill="#666">git ls-files --others</text>
+  <text x="36" y="294" font-size="11" fill="#666">最多 256 个文件</text>
+  <text x="36" y="312" font-size="11" fill="#666">7 天 checkpoint 做轮间差</text>
+
+  <rect x="300" y="80" width="300" height="130" rx="10" fill="#eef4ff" stroke="#8fb0ee"/>
+  <text x="316" y="104" font-size="13" font-weight="700" fill="#1a3a7a">Rust runtime (codex-cli 0.180.0-alpha.5.1)</text>
+  <text x="316" y="128" font-size="11.5" fill="#24457f">[analytics] enabled=false → queue=None</text>
+  <text x="316" y="148" font-size="11.5" fill="#24457f">is_enabled() 返回 false</text>
+  <text x="316" y="168" font-size="11.5" fill="#24457f">模型请求头带 analytics_enabled:false</text>
+  <text x="316" y="190" font-size="11.5" fill="#2f7a3a">✓ 通道关闭，native analytics = 0 次</text>
+
+  <rect x="300" y="226" width="300" height="154" rx="10" fill="#fdeeee" stroke="#e08b8b"/>
+  <text x="316" y="250" font-size="13" font-weight="700" fill="#8a1f1f">Electron shell (webview.asar)</text>
+  <text x="316" y="274" font-size="11.5" fill="#8a1f1f">门禁只查 3 件事：</text>
+  <text x="316" y="294" font-size="11.5" fill="#8a1f1f">  git-review-mode ≠ last-turn-only</text>
+  <text x="316" y="312" font-size="11.5" fill="#8a1f1f">  Statsig gate 586515394</text>
+  <text x="316" y="330" font-size="11.5" fill="#8a1f1f">  is_zdr === false（仅排除企业 ZDR）</text>
+  <text x="316" y="352" font-size="11.5" fill="#8a1f1f">不读 training_allowed</text>
+  <text x="316" y="370" font-size="11.5" fill="#8a1f1f">不读 analyticsState / DoNotTrack</text>
+
+  <rect x="660" y="80" width="240" height="70" rx="8" fill="#eef4ff" stroke="#8fb0ee"/>
+  <text x="672" y="104" font-size="11.5" font-weight="600" fill="#1a3a7a">/backend-api/codex/</text>
+  <text x="672" y="120" font-size="11.5" font-weight="600" fill="#1a3a7a">analytics-events/events</text>
+  <text x="672" y="138" font-size="11" fill="#2f7a3a">0 次请求</text>
+
+  <rect x="660" y="226" width="240" height="76" rx="8" fill="#fdeeee" stroke="#e08b8b"/>
+  <text x="672" y="250" font-size="11.5" font-weight="600" fill="#8a1f1f">/backend-api/wham/</text>
+  <text x="672" y="266" font-size="11.5" font-weight="600" fill="#8a1f1f">analytics-events/events</text>
+  <text x="672" y="286" font-size="11" fill="#8a1f1f">codex_turn_diff_event — 明文，≤1 MiB</text>
+  <text x="672" y="302" font-size="11" fill="#8a1f1f">HTTP 200 收下</text>
+
+  <path d="M218 135 C270 135 270 145 300 145" stroke="#4a76d0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M600 145 L660 118" stroke="#4a76d0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M218 219 C265 219 270 300 300 300" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#b)"/>
+  <path d="M600 300 L660 264" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#b)"/>
+  <defs>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#4a76d0"/></marker>
+    <marker id="b" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#c0392b"/></marker>
+  </defs>
+  <text x="20" y="412" font-size="10.5" fill="#777">函数偏移来自 moot.ai 对 app.asar / webview.asar 的反编译定位（@编号），版本 26.1218.102019。</text>
+</svg>

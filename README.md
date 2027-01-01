@@ -4,8 +4,8 @@
 
 ## 📊 统计
 
-- **总文章数**: 409 篇
-- **最后更新**: 2026-12-31 08:02
+- **总文章数**: 410 篇
+- **最后更新**: 2027-01-01 08:02
 
 ---
 
@@ -20,7 +20,7 @@
 | AI基础设施 | 11 篇 |
 | 安全 | 4 篇 |
 | 开发工具 | 4 篇 |
-| AI Agent | 4 篇 |
+| AI Agent | 5 篇 |
 | AI 工程 | 3 篇 |
 
 ---
@@ -29,6 +29,7 @@
 
 | 文件名 | 标题 | 日期 | 分类 |
 |--------|------|------|------|
+| [2027-01-01-codex-desktop-raw-diff-analytics-bypass.md](https://github.com/kejun/blogpost/blob/main/2027-01-01-codex-desktop-raw-diff-analytics-bypass.md) | ChatGPT Desktop 的隐私开关为什么失灵：两条埋点路径、四道没接上的门 | 2027-01-01 | AI Agent |
 | [2026-12-31-hermes-agent-self-improving-agent-engineering.md](https://github.com/kejun/blogpost/blob/main/2026-12-31-hermes-agent-self-improving-agent-engineering.md) | Hermes Agent 拆解：278,200 星、1.85 GB 仓库里的自我改进机构 | 2026-12-31 | AI Agent |
 | [2026-12-30-marlin-kv-memory-silent-reasoning-4b.md](https://github.com/kejun/blogpost/blob/main/2026-12-30-marlin-kv-memory-silent-reasoning-4b.md) | Marlin-4B 深度拆解：把思考写进 KV 槽位 | 2026-12-30 | AI 工程 |
 | [2026-12-29-fastapi-native-mcp-app-mcp.md](https://github.com/kejun/blogpost/blob/main/2026-12-29-fastapi-native-mcp-app-mcp.md) | FastAPI 原生支持 MCP：app.mcp() 与 Agent 时代的框架形态 | 2026-12-29 | AI 工程 |
