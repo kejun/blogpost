@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="860" height="360" fill="#0d1117"/>
+  <text x="30" y="40" fill="#e6edf3" font-size="19" font-weight="700">TRELLIS.3 统一抽象：同一模型 + 同一权重，靠 Ω（目标域）区分任务</text>
+  <text x="30" y="68" fill="#8b949e" font-size="14">GΩ = 𝒢θ(Ω, 𝒞sem, 𝒞spat, 𝒞geom)    —  仅 Ω 内体素被更新，其余值原样复用</text>
+  <!-- panels -->
+  <g>
+    <rect x="30" y="95" width="185" height="130" rx="10" fill="#161b22" stroke="#30363d"/>
+    <g fill="#30363d">
+      <rect x="55" y="120" width="30" height="30"/><rect x="85" y="120" width="30" height="30"/><rect x="115" y="120" width="30" height="30"/>
+      <rect x="55" y="150" width="30" height="30"/><rect x="85" y="150" width="30" height="30"/><rect x="115" y="150" width="30" height="30"/>
+      <rect x="55" y="180" width="30" height="30"/><rect x="85" y="180" width="30" height="30"/><rect x="115" y="180" width="30" height="30"/>
+    </g>
+    <g fill="#238636" opacity="0.85">
+      <rect x="57" y="122" width="26" height="26"/><rect x="87" y="122" width="26" height="26"/><rect x="117" y="122" width="26" height="26"/>
+      <rect x="57" y="152" width="26" height="26"/><rect x="87" y="152" width="26" height="26"/><rect x="117" y="152" width="26" height="26"/>
+      <rect x="57" y="182" width="26" height="26"/><rect x="87" y="182" width="26" height="26"/><rect x="117" y="182" width="26" height="26"/>
+    </g>
+    <text x="165" y="118" fill="#e6edf3" font-size="12">Ω = 全体积</text>
+    <text x="45" y="250" fill="#e6edf3" font-size="14" font-weight="600">整物体生成</text>
+    <text x="45" y="270" fill="#8b949e" font-size="12">空网格，参考图 + prompt</text>
+  </g>
+  <g>
+    <rect x="240" y="95" width="185" height="130" rx="10" fill="#161b22" stroke="#30363d"/>
+    <g fill="#21262d">
+      <rect x="265" y="120" width="30" height="30"/><rect x="295" y="120" width="30" height="30"/><rect x="325" y="120" width="30" height="30"/>
+      <rect x="265" y="150" width="30" height="30"/><rect x="295" y="150" width="30" height="30"/><rect x="325" y="150" width="30" height="30"/>
+      <rect x="265" y="180" width="30" height="30"/><rect x="295" y="180" width="30" height="30"/><rect x="325" y="180" width="30" height="30"/>
+    </g>
+    <g fill="#1f6feb" opacity="0.9"><rect x="297" y="122" width="26" height="26"/><rect x="297" y="152" width="26" height="26"/></g>
+    <g fill="#8b6914" opacity="0.85"><rect x="327" y="152" width="26" height="26"/><rect x="267" y="182" width="26" height="26"/></g>
+    <text x="375" y="118" fill="#7ee787" font-size="12">Ω 局部</text>
+    <text x="255" y="250" fill="#e6edf3" font-size="14" font-weight="600">局部编辑 / 修复</text>
+    <text x="255" y="270" fill="#8b949e" font-size="12">邻块作上下文，其余不动</text>
+  </g>
+  <g>
+    <rect x="450" y="95" width="185" height="130" rx="10" fill="#161b22" stroke="#30363d"/>
+    <ellipse cx="542" cy="160" rx="58" ry="42" fill="#21262d" stroke="#30363d"/>
+    <ellipse cx="542" cy="160" rx="58" ry="42" fill="none" stroke="#7ee787" stroke-width="6" stroke-dasharray="10 12"/>
+    <text x="585" y="118" fill="#e6edf3" font-size="12">Ω = 表面薄壳</text>
+    <text x="465" y="250" fill="#e6edf3" font-size="14" font-weight="600">细化 / 粗到细</text>
+    <text x="465" y="270" fill="#8b949e" font-size="12">512³ → 2048³ 同一模型</text>
+  </g>
+  <g>
+    <rect x="660" y="95" width="170" height="130" rx="10" fill="#161b22" stroke="#30363d"/>
+    <g fill="#21262d"><rect x="690" y="125" width="28" height="28"/><rect x="718" y="125" width="28" height="28"/><rect x="690" y="153" width="28" height="28"/><rect x="718" y="153" width="28" height="28"/></g>
+    <g fill="#a371f7" opacity="0.9"><rect x="748" y="153" width="28" height="28"/><rect x="748" y="181" width="28" height="28"/></g>
+    <text x="672" y="118" fill="#e6edf3" font-size="12">Ω 由 mask 给定</text>
+    <text x="672" y="250" fill="#e6edf3" font-size="14" font-weight="600">分件 / Outpaint</text>
+    <text x="672" y="270" fill="#8b949e" font-size="12">𝒞geom 置空或共享边界面</text>
+  </g>
+  <!-- bottom bar -->
+  <rect x="30" y="300" width="800" height="36" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="46" y="323" fill="#e6edf3" font-size="13">同一 3.88B 稀疏 Transformer · 无 3D VAE · 显式表面位移场 + S³ flow matching · 未触及体素直接复用，无重编码漂移</text>
+</svg>
